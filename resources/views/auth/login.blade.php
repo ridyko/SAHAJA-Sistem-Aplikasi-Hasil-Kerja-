@@ -108,63 +108,56 @@
             </button>
         </form>
 
-        <div class="mt-12 pt-8 border-t border-white/5 text-center">
+        <!-- Quick Access Demo Section -->
+        <div class="mt-10 pt-8 border-t border-white/5">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-bolt text-amber-400 text-xs"></i>
+                    <h3 class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]">Akses Cepat Uji Coba</h3>
+                </div>
+                <span class="text-[9px] text-amber-500/50 font-bold uppercase tracking-widest bg-amber-500/10 px-2 py-0.5 rounded-md">Reset 23:00 WIB</span>
+            </div>
+            
+            <div class="grid grid-cols-1 gap-2">
+                <!-- Admin -->
+                <button onclick="fillLogin('admin@example.com', 'password')" class="flex items-center justify-between p-3 bg-white/5 hover:bg-white/10 rounded-xl border border-white/5 hover:border-blue-500/30 transition-all group">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-7 h-7 bg-blue-600/20 rounded-lg flex items-center justify-center text-blue-400 text-[10px]">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <span class="text-[11px] font-bold text-slate-300 group-hover:text-white transition-colors">Super Admin</span>
+                    </div>
+                    <i class="fas fa-chevron-right text-[8px] text-slate-600 group-hover:text-blue-400"></i>
+                </button>
+
+                <!-- Laboran -->
+                <button onclick="fillLogin('laboran@example.com', 'password')" class="flex items-center justify-between p-3 bg-white/5 hover:bg-white/10 rounded-xl border border-white/5 hover:border-emerald-500/30 transition-all group">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-7 h-7 bg-emerald-600/20 rounded-lg flex items-center justify-center text-emerald-400 text-[10px]">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <span class="text-[11px] font-bold text-slate-300 group-hover:text-white transition-colors">Staf Laboran</span>
+                    </div>
+                    <i class="fas fa-chevron-right text-[8px] text-slate-600 group-hover:text-emerald-400"></i>
+                </button>
+
+                <!-- Kepegawaian -->
+                <button onclick="fillLogin('kepegawaian@example.com', 'password')" class="flex items-center justify-between p-3 bg-white/5 hover:bg-white/10 rounded-xl border border-white/5 hover:border-indigo-500/30 transition-all group">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-7 h-7 bg-indigo-600/20 rounded-lg flex items-center justify-center text-indigo-400 text-[10px]">
+                            <i class="fas fa-id-card"></i>
+                        </div>
+                        <span class="text-[11px] font-bold text-slate-300 group-hover:text-white transition-colors">Kepegawaian</span>
+                    </div>
+                    <i class="fas fa-chevron-right text-[8px] text-slate-600 group-hover:text-indigo-400"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="mt-8 pt-8 border-t border-white/5 text-center">
             <a href="{{ route('dashboard.utama') }}" class="text-slate-500 hover:text-white text-sm font-semibold transition-all">
                 <i class="fas fa-arrow-left mr-2"></i> Kembali ke Beranda
             </a>
-        </div>
-    </div>
-
-    <!-- Demo Accounts Section -->
-    <div class="w-full max-w-lg mt-8 mb-20">
-        <div class="glass-card rounded-[2.5rem] p-8 border-amber-500/20 bg-amber-500/5">
-            <div class="flex items-center space-x-3 mb-6">
-                <div class="w-10 h-10 bg-amber-500/20 rounded-xl flex items-center justify-center text-amber-500">
-                    <i class="fas fa-flask"></i>
-                </div>
-                <div>
-                    <h2 class="text-white font-bold text-lg tracking-tight">AKUN DEMO — UJI COBA SISTEM</h2>
-                    <p class="text-[10px] text-amber-500/80 font-bold uppercase tracking-widest">Data direset otomatis setiap pukul 23:00 WIB</p>
-                </div>
-            </div>
-
-            <div class="space-y-3">
-                <!-- Admin Account -->
-                <div onclick="fillLogin('admin@example.com', 'password')" class="group flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 hover:border-blue-500/30 hover:bg-white/10 transition-all cursor-pointer">
-                    <div class="flex items-center space-x-4">
-                        <span class="px-3 py-1 bg-blue-600 rounded-lg text-[10px] font-black text-white uppercase tracking-tighter shadow-lg shadow-blue-600/20">Super Admin</span>
-                        <div class="text-left">
-                            <p class="text-xs font-bold text-white mb-0.5">admin@example.com</p>
-                            <p class="text-[10px] text-slate-500 font-medium tracking-widest uppercase">Pass: password</p>
-                        </div>
-                    </div>
-                    <i class="fas fa-mouse-pointer text-slate-600 group-hover:text-blue-400 transition-colors"></i>
-                </div>
-
-                <!-- Laboran Account -->
-                <div onclick="fillLogin('laboran@example.com', 'password')" class="group flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 hover:border-emerald-500/30 hover:bg-white/10 transition-all cursor-pointer">
-                    <div class="flex items-center space-x-4">
-                        <span class="px-3 py-1 bg-emerald-600 rounded-lg text-[10px] font-black text-white uppercase tracking-tighter shadow-lg shadow-emerald-600/20">Staf Laboran</span>
-                        <div class="text-left">
-                            <p class="text-xs font-bold text-white mb-0.5">laboran@example.com</p>
-                            <p class="text-[10px] text-slate-500 font-medium tracking-widest uppercase">Pass: password</p>
-                        </div>
-                    </div>
-                    <i class="fas fa-mouse-pointer text-slate-600 group-hover:text-emerald-400 transition-colors"></i>
-                </div>
-
-                <!-- Kepegawaian Account -->
-                <div onclick="fillLogin('kepegawaian@example.com', 'password')" class="group flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 hover:border-indigo-500/30 hover:bg-white/10 transition-all cursor-pointer">
-                    <div class="flex items-center space-x-4">
-                        <span class="px-3 py-1 bg-indigo-600 rounded-lg text-[10px] font-black text-white uppercase tracking-tighter shadow-lg shadow-indigo-600/20">Kepegawaian</span>
-                        <div class="text-left">
-                            <p class="text-xs font-bold text-white mb-0.5">kepegawaian@example.com</p>
-                            <p class="text-[10px] text-slate-500 font-medium tracking-widest uppercase">Pass: password</p>
-                        </div>
-                    </div>
-                    <i class="fas fa-mouse-pointer text-slate-600 group-hover:text-indigo-400 transition-colors"></i>
-                </div>
-            </div>
         </div>
     </div>
 
