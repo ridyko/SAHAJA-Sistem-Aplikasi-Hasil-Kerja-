@@ -61,7 +61,7 @@
         }
     </style>
 </head>
-<body class="min-h-screen flex items-center justify-center p-4">
+<body class="min-h-screen flex flex-col items-center justify-center p-4 py-10">
     <div class="mesh-gradient"></div>
 
     <div class="w-full max-w-lg glass-card rounded-[2.5rem] p-10 lg:p-14 relative overflow-hidden">
