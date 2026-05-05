@@ -12,7 +12,6 @@
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background-color: #020617;
-            overflow: hidden;
         }
         
         .mesh-gradient {
@@ -115,5 +114,72 @@
             </a>
         </div>
     </div>
+
+    <!-- Demo Accounts Section -->
+    <div class="w-full max-w-lg mt-8 mb-20">
+        <div class="glass-card rounded-[2.5rem] p-8 border-amber-500/20 bg-amber-500/5">
+            <div class="flex items-center space-x-3 mb-6">
+                <div class="w-10 h-10 bg-amber-500/20 rounded-xl flex items-center justify-center text-amber-500">
+                    <i class="fas fa-flask"></i>
+                </div>
+                <div>
+                    <h2 class="text-white font-bold text-lg tracking-tight">AKUN DEMO — UJI COBA SISTEM</h2>
+                    <p class="text-[10px] text-amber-500/80 font-bold uppercase tracking-widest">Data direset otomatis setiap pukul 23:00 WIB</p>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                <!-- Admin Account -->
+                <div onclick="fillLogin('admin@example.com', 'password')" class="group flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 hover:border-blue-500/30 hover:bg-white/10 transition-all cursor-pointer">
+                    <div class="flex items-center space-x-4">
+                        <span class="px-3 py-1 bg-blue-600 rounded-lg text-[10px] font-black text-white uppercase tracking-tighter shadow-lg shadow-blue-600/20">Super Admin</span>
+                        <div class="text-left">
+                            <p class="text-xs font-bold text-white mb-0.5">admin@example.com</p>
+                            <p class="text-[10px] text-slate-500 font-medium tracking-widest uppercase">Pass: password</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-mouse-pointer text-slate-600 group-hover:text-blue-400 transition-colors"></i>
+                </div>
+
+                <!-- Laboran Account -->
+                <div onclick="fillLogin('laboran@example.com', 'password')" class="group flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 hover:border-emerald-500/30 hover:bg-white/10 transition-all cursor-pointer">
+                    <div class="flex items-center space-x-4">
+                        <span class="px-3 py-1 bg-emerald-600 rounded-lg text-[10px] font-black text-white uppercase tracking-tighter shadow-lg shadow-emerald-600/20">Staf Laboran</span>
+                        <div class="text-left">
+                            <p class="text-xs font-bold text-white mb-0.5">laboran@example.com</p>
+                            <p class="text-[10px] text-slate-500 font-medium tracking-widest uppercase">Pass: password</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-mouse-pointer text-slate-600 group-hover:text-emerald-400 transition-colors"></i>
+                </div>
+
+                <!-- Kepegawaian Account -->
+                <div onclick="fillLogin('kepegawaian@example.com', 'password')" class="group flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 hover:border-indigo-500/30 hover:bg-white/10 transition-all cursor-pointer">
+                    <div class="flex items-center space-x-4">
+                        <span class="px-3 py-1 bg-indigo-600 rounded-lg text-[10px] font-black text-white uppercase tracking-tighter shadow-lg shadow-indigo-600/20">Kepegawaian</span>
+                        <div class="text-left">
+                            <p class="text-xs font-bold text-white mb-0.5">kepegawaian@example.com</p>
+                            <p class="text-[10px] text-slate-500 font-medium tracking-widest uppercase">Pass: password</p>
+                        </div>
+                    </div>
+                    <i class="fas fa-mouse-pointer text-slate-600 group-hover:text-indigo-400 transition-colors"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function fillLogin(email, password) {
+            document.querySelector('input[name="email"]').value = email;
+            document.querySelector('input[name="password"]').value = password;
+            
+            // Add visual feedback
+            const btn = document.querySelector('button[type="submit"]');
+            btn.classList.add('scale-105', 'shadow-blue-500/50');
+            setTimeout(() => {
+                btn.classList.remove('scale-105', 'shadow-blue-500/50');
+            }, 500);
+        }
+    </script>
 </body>
 </html>
