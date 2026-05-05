@@ -107,7 +107,7 @@
                         <i class="fas fa-file-pdf text-3xl"></i>
                     </div>
                     <h3 class="text-3xl font-black text-slate-800 dark:text-white mb-4 tracking-tight">Cetak Laporan</h3>
-                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed mb-10 text-lg">Unduh rekapitulasi kinerja bulanan Anda dalam format PDF resmi.</p>
+                    <p class="text-slate-500 dark:text-slate-400 leading-relaxed mb-10 text-lg">Unduh hasil kerja bulanan Anda dalam format PDF resmi.</p>
                     <div class="flex items-center text-rose-600 dark:text-rose-400 font-black text-sm uppercase tracking-widest group-hover:translate-x-3 transition-transform">
                         Unduh PDF <i class="fas fa-arrow-right ml-3"></i>
                     </div>

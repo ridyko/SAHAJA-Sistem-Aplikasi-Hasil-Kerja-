@@ -1,11 +1,11 @@
-# 📊 Aplikasi Rekapitulasi Kinerja (ARK) - SMK Negeri 2 Konoha `v1.2.5`
+# 📊 SAHAJA (Sistem Aplikasi Hasil Kerja) - SMK Negeri 2 Konoha `v1.2.5`
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ## 🎯 Tujuan Aplikasi
-Aplikasi Rekapitulasi Kinerja (ARK) dirancang untuk mentransformasi sistem pelaporan kinerja manual menjadi platform digital yang efisien, transparan, dan akuntabel. Aplikasi ini bertujuan untuk mendokumentasikan setiap aktivitas harian pegawai secara sistematis guna memudahkan proses pemantauan (monitoring) dan evaluasi kinerja tahunan.
+SAHAJA (Sistem Aplikasi Hasil Kerja) dirancang untuk mentransformasi sistem pelaporan kinerja manual menjadi platform digital yang efisien, transparan, dan akuntabel. Aplikasi ini bertujuan untuk mendokumentasikan setiap aktivitas harian pegawai secara sistematis guna memudahkan proses pemantauan (monitoring) dan evaluasi kinerja tahunan.
 
 ## 👥 Target Pengguna
 1.  **PPPK Paruh Waktu Tenaga Kependidikan (TENDIK)**: Sebagai pengguna utama untuk menginput laporan kinerja harian dan mengunduh rekapitulasi bulanan. Mencakup jabatan:
@@ -39,7 +39,7 @@ Aplikasi Rekapitulasi Kinerja (ARK) dirancang untuk mentransformasi sistem pelap
 ### Langkah-langkah
 1.  **Clone Repositori**
     ```bash
-    git clone https://github.com/ridyko/AplikasiHasilKinerjaPPPK-PW.git
+    git clone https://github.com/ridyko/SAHAJA-Sistem-Aplikasi-Hasil-Kerja-.git
     ```
 2.  **Konfigurasi Dasar**
     Salin file `.env.example` menjadi `.env` dan atur `APP_KEY` menggunakan:

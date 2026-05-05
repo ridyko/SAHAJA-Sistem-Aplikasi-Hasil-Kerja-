@@ -35,7 +35,7 @@
         </div>
 
         <div class="mt-12 pt-8 border-t border-slate-800/50">
-            <p class="text-[10px] text-slate-600 font-bold uppercase tracking-widest">Aplikasi Rekapitulasi Kinerja &copy; 2024</p>
+            <p class="text-[10px] text-slate-600 font-bold uppercase tracking-widest">SAHAJA (Sistem Aplikasi Hasil Kerja) &copy; 2024</p>
         </div>
     </div>
 </body>

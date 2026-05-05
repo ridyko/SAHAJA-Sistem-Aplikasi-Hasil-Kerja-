@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ $setting->app_name ?? 'Aplikasi Hasil Kinerja' }}</title>
+    <title>{{ $setting->app_name ?? 'SAHAJA (Sistem Aplikasi Hasil Kerja)' }}</title>
     
     <link rel="icon" type="image/jpg" href="{{ $setting->logo ? asset('storage/' . $setting->logo) : 'https://upload.wikimedia.org/wikipedia/commons/b/b9/Coat_of_arms_of_Jakarta.svg' }}">
     

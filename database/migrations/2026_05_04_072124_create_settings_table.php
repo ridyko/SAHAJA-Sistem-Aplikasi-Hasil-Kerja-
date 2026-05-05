@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('settings', function (Blueprint $table) {
             $table->id();
-            $table->string('app_name')->default('Aplikasi Hasil Kinerja');
+            $table->string('app_name')->default('SAHAJA (Sistem Aplikasi Hasil Kerja)');
             $table->string('school_name')->default('SMK Negeri 2 Konoha');
             $table->string('logo')->nullable();
             $table->string('primary_color')->default('#1e3c72');

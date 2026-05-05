@@ -9,7 +9,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::table('settings', function (Blueprint $table) {
-            $table->string('hero_badge')->default('Platform Rekapitulasi Kinerja Modern')->after('secondary_color');
+            $table->string('hero_badge')->default('Platform Pelaporan Hasil Kerja Modern')->after('secondary_color');
         });
     }
 

@@ -17,7 +17,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         Setting::create([
-            'app_name' => 'Aplikasi Hasil Kinerja',
+            'app_name' => 'SAHAJA (Sistem Aplikasi Hasil Kerja)',
             'school_name' => 'SMK Negeri 2 Konoha',
             'primary_color' => '#1e3c72',
             'secondary_color' => '#2a5298',
