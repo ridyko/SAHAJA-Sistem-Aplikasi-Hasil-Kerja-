@@ -29,48 +29,33 @@ SAHAJA (Sistem Aplikasi Hasil Kerja) dirancang untuk mentransformasi sistem pela
 
 ---
 
-## 🚀 Panduan Instalasi
+## 🚀 Panduan Instalasi & Aktivasi
 
-### Prasyarat
-*   PHP >= 8.2
-*   MySQL / MariaDB
-*   Apache / Nginx
+Untuk panduan lengkap dalam format dokumen (Lokal & Hosting), silakan baca:
+[📄 PANDUAN_INSTALASI.md](./PANDUAN_INSTALASI.md)
 
-### Langkah-langkah
-1.  **Clone Repositori**
-    ```bash
-    git clone https://github.com/ridyko/SAHAJA-Sistem-Aplikasi-Hasil-Kerja-.git
-    ```
-2.  **Konfigurasi Dasar**
-    Salin file `.env.example` menjadi `.env` dan atur `APP_KEY` menggunakan:
-    ```bash
-    php artisan key:generate
-    ```
-3.  **Setup via Browser**
-    Akses URL berikut untuk melakukan konfigurasi database dan aktivasi sistem:
-    ```text
-    http://domain-anda.com/install
-    ```
-4.  **Optimasi (Opsional)**
-    Setelah instalasi, jalankan perintah ini jika berada di lingkungan hosting:
-    ```bash
-    php artisan optimize:clear
-    php artisan storage:link
-    ```
+### ⚡ Ringkasan Cepat (Lokal)
+1. **Clone & Config:**
+   ```bash
+   git clone https://github.com/ridyko/SAHAJA-Sistem-Aplikasi-Hasil-Kerja-.git
+   cp .env.example .env
+   php artisan key:generate
+   ```
+2. **Database:** Buat database `rekapitulasi_db` di MySQL, lalu:
+   ```bash
+   php artisan migrate:fresh --seed
+   ```
+3. **Aktivasi:** Pastikan `.env` memiliki key untuk localhost:
+   ```env
+   APP_LICENSE_KEY=c8a56480a3750deb4155c4b9605b12d7
+   ```
 
----
+### 🔐 Logika Aktivasi (Maintenance)
+Jika Anda mengganti domain, gunakan formula berikut:
+*   **Variable:** `APP_LICENSE_SALT` (Atur di `.env`)
+*   **Rumus:** `MD5(Domain + Salt)` atau gunakan Bcrypt Hash untuk keamanan maksimal.
+*   **Contoh MD5:** `md5("localhost" . env("APP_LICENSE_SALT"))`
 
-## 🔐 Logika Aktivasi (Teknis)
-Aplikasi ini dilengkapi dengan sistem perlindungan domain melalui **Activation Key**. Berikut adalah rumusan teknis untuk keperluan pemeliharaan (maintenance):
-
-*   **Algoritma**: MD5 Hashing
-*   **Parameter**: `Domain_Name` + `Secret_Salt`
-*   **Secret Salt**: `KONOHA_SECRET_2024`
-*   **Rumus**:
-    ```text
-    APP_LICENSE_KEY = MD5(request->getHost() . "KONOHA_SECRET_2024")
-    ```
-*Catatan: Pastikan License Key ini terdaftar di file `.env` agar aplikasi dapat berjalan di domain yang dituju.*
 
 ---
 

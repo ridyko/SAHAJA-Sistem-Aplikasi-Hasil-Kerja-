@@ -12,18 +12,26 @@ class LicenseCheck
      */
     public function handle(Request $request, Closure $next)
     {
-        // Kata Rahasia (Salt) - Jangan beritahu siapapun!
-        $salt = "KONOHA_SECRET_2024"; 
         $domain = $request->getHost();
-        
-        // Generate kunci yang diharapkan berdasarkan domain yang sedang diakses
-        $expectedKey = md5($domain . $salt);
+        $licenseKey = config('app.license_key');
+        $salt = config('app.license_salt');
 
-        // Jika Key di config tidak cocok dengan kunci domain, kunci aplikasi!
-        if (config('app.license_key') !== $expectedKey) {
-            return response()->view('errors.license', [], 403);
+        // Menggunakan Bcrypt untuk keamanan lebih tinggi (Hash Check)
+        // Jika key diawali dengan $2y$ (Bcrypt), gunakan Hash::check
+        if (str_starts_with($licenseKey, '$2y$')) {
+            if (!\Illuminate\Support\Facades\Hash::check($domain . $salt, $licenseKey)) {
+                return response()->view('errors.license', [], 403);
+            }
+        } 
+        // Fallback ke MD5 untuk kompatibilitas lama (atau jika belum di-hash)
+        else {
+            $expectedKey = md5($domain . $salt);
+            if ($licenseKey !== $expectedKey) {
+                return response()->view('errors.license', [], 403);
+            }
         }
 
         return $next($request);
     }
+
 }
